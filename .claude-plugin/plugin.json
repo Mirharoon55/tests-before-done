@@ -1,0 +1,10 @@
+{
+  "name": "tests-before-done",
+  "version": "1.0.0",
+  "description": "Claude Code cannot finish a turn while your tests fail. It gets the test output and goes back to fix the cause.",
+  "author": { "name": "Haroon Shahzad", "url": "https://github.com/Mirharoon55" },
+  "homepage": "https://github.com/Mirharoon55/tests-before-done",
+  "repository": "https://github.com/Mirharoon55/tests-before-done",
+  "license": "MIT",
+  "keywords": ["tests", "hooks", "dotnet", "python", "quality"]
+}

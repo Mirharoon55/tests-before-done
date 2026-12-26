@@ -1,0 +1,11 @@
+{
+  "description": "Notes the state of the code when you send a message, and runs your tests when Claude wants to stop.",
+  "hooks": {
+    "UserPromptSubmit": [
+      { "hooks": [ { "type": "command", "shell": "bash", "command": "bash \"${CLAUDE_PLUGIN_ROOT}/scripts/guard.sh\" start", "timeout": 30 } ] }
+    ],
+    "Stop": [
+      { "hooks": [ { "type": "command", "shell": "bash", "command": "bash \"${CLAUDE_PLUGIN_ROOT}/scripts/guard.sh\" stop", "timeout": 600, "statusMessage": "Running your tests" } ] }
+    ]
+  }
+}

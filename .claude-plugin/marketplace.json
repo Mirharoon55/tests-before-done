@@ -1,0 +1,12 @@
+{
+  "name": "haroon-tools",
+  "owner": { "name": "Haroon Shahzad" },
+  "description": "Small Claude Code plugins that do one job",
+  "plugins": [
+    {
+      "name": "tests-before-done",
+      "source": "./",
+      "description": "Claude Code cannot finish a turn while your tests fail. It gets the test output and goes back to fix the cause."
+    }
+  ]
+}
